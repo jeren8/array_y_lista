@@ -1,0 +1,215 @@
+EJERCICIO 1 Crear un array de puntajes
+using System.Collections.Generic;
+
+using Unity.CodeEditor;
+using UnityEngine;
+
+public class GameManager : MonoBehaviour
+{
+    int[] puntajes = new int[5];
+    void Start()
+    {
+     puntajes[0] = 0;
+        puntajes[1] = 10;
+        puntajes[2] = 20;
+        puntajes[3] = 30;
+        puntajes[4] = 40;
+        puntajes[5] = 50;
+
+        Debug.Log("primer puntaje: " +  puntajes[0]);
+        Debug.Log("ultimo puntaje: " +  (puntajes[0] + puntajes[5]));
+    }
+}
+EJERCICIO 2 Crear lista de ítems
+using System.Collections.Generic;
+using UnityEngine;
+
+public class GameManager2 : MonoBehaviour
+{
+    //Lista: Inventario 
+    List<string> inventario = new List<string>();
+
+    void Start()
+    {
+        
+        inventario.Add("espada");
+        inventario.Add("elitras");
+        inventario.Add("manzana dorada");
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+EJERCICIO 3 Array de vidas
+using UnityEngine;
+
+public class GameManager3 : MonoBehaviour
+{
+    //Array: vida de jugador
+    int[] vidas = new int[3];
+    void Start()
+    {
+        //Array: vida de jugador
+
+        vidas[0] = 3;
+        vidas[1] = 2;
+        vidas[2] = 1;
+     int [] vidas2 = new int[3]; vidas[3] = 0;
+       
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+EJERCICIO 4  Lista de enemigos
+using System.Collections.Generic;
+using UnityEngine;
+
+public class GameManager4 : MonoBehaviour
+{
+    // Lista: enemigos 
+    List<string> enemigos = new List<string>();
+    void Start()
+    {
+        enemigos.Add("Keiko");
+        enemigos.Add("porky");
+        enemigos.Add("Jpp");
+        enemigos.Add("Acuña");
+
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+EJERCICIO 5 Inicialización combinada
+using System.Collections.Generic;
+using UnityEngine;
+
+public class GameManager5 : MonoBehaviour
+{
+    //Array: de items
+    int[] numero = new int[3];
+    void Start()
+    {
+        numero[0] = 1;
+        numero[1] = 2;
+        numero[2] = 3;
+
+        List<string> lista = new List<string>();
+        lista.Add("espada");
+        lista.Add("escudo");
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+EJERCICIO 6 Mostrar primer y último elemento (array)
+using UnityEngine;
+
+public class GameManager6 : MonoBehaviour
+{
+    // array de numeros 
+    int[] numeros = new int[5];
+    void Start()
+    {
+        numeros[0] = 5;
+        numeros[1] = 10;
+        numeros[2] = 15;
+        numeros[3] = 20;
+        numeros[4] = 25;
+        Debug.Log("primer elemento: " + numeros[0]);
+        Debug.Log("ultimo elemento: " + numeros[4]);
+       
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+EJERCICIO 7  Modificar posición específica
+using UnityEngine;
+
+public class GameManager7 : MonoBehaviour
+{
+    // Mostrar primer y último elemento
+    int[] numero = new int[5];
+    void Start()
+    {
+        numero[0] = 1;
+        numero[1] = 2;
+        numero[2] = 3;
+        numero[3] = 4;
+        numero[4] = 5;
+
+        numero[2] = 99;
+        
+        Debug.Log("nuevo valor en la posicion 2: " + numero[2]);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+EJERCICIO 8 Acceso en lista
+using System.Collections.Generic;
+using UnityEngine;
+
+public class GameManager8 : MonoBehaviour
+{
+    // Acceso en lista
+    List<string> lista = new List<string>();
+    void Start()
+    {
+        lista.Add("netherite");
+        lista.Add("diamante");
+        lista.Add("hierro");
+        lista.Add("oro");
+        Debug.Log("elemento en la posicion 1: "+ lista[1]);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
+EJERCICIO 9
+using System.Collections.Generic;
+using UnityEngine;
+
+public class GameManager9 : MonoBehaviour
+{
+    // crear lista
+    List<string> lista = new List<string>();
+    void Start()
+    {
+        lista.Add("A");
+        lista.Add("B");
+        lista.Add("C");
+        lista.Add("D");
+        lista.Remove("c");
+        Debug.Log("cantidad de elementos: " +  lista.Count);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+}
